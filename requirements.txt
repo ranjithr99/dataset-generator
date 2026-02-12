@@ -1,6 +1,13 @@
+# Core
 google-genai>=0.2.0
-pandas>=2.0.0
 python-dotenv>=1.0.0
-tqdm>=4.66.0
 Faker>=20.0.0
+tqdm>=4.66.0
 
+# Output formats
+pandas>=2.0.0          # parquet + dataframe output
+openpyxl>=3.1.0        # excel (.xlsx) output
+pyarrow>=14.0.0        # parquet output
+
+# Optional: regex-based data generation
+# rstr>=0.2.7           # uncomment to enable regex pattern constraints

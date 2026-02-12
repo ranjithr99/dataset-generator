@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datasetgen"
+version = "0.1.0"
+description = "Generate large synthetic datasets from plain English descriptions or templates"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["dataset", "synthetic data", "data generation", "faker", "gemini", "csv", "parquet"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Utilities",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "google-genai>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "Faker>=20.0.0",
+    "tqdm>=4.66.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0",
+    "pyarrow>=14.0.0",
+]
+
+[project.optional-dependencies]
+regex = ["rstr>=0.2.7"]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[project.scripts]
+datasetgen = "datasetgen.cli:main"
+
+[project.urls]
+Repository = "https://github.com/your-username/datasetgen"
+
+[tool.setuptools.packages.find]
+where = ["src"]
